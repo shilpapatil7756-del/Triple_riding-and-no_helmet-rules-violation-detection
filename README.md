@@ -59,9 +59,9 @@ Multi-camera tracking system
 
 Author
 
-K L Mandara
-AI/ML Enthusiast
+shilpa
+computer science and engineer
 
-📧 gowdasridevi446@gmail.com
+📧 shilpapatil7756@gmail.com
 
 🔗 LinkedIn: SRIDEVI
